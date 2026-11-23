@@ -1,0 +1,23 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+
+# Local environments
+.conda/
+.venv/
+venv/
+
+# MNIST data (download separately; do not commit dataset files)
+data/MNIST/*
+!data/MNIST/README.md
+
+# Generated simulation outputs
+mnist_snn_output/
+results/*
+!results/.gitkeep
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
