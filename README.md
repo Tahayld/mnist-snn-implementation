@@ -221,30 +221,6 @@ simülasyonlarında ise aynı ağ ve aynı bağlantı matrisleri kullanılır.
 Diehl, P. U. & Cook, M. (2015), *Unsupervised learning of digit recognition
 using spike-timing-dependent plasticity*, Frontiers in Computational
 Neuroscience. https://doi.org/10.3389/fncom.2015.00099
-
-## 12. GitHub'a yükleme
-
-Bu proje klasörü yerel bir Git deposu olarak başlatılmıştır (`main` branch).
-GitHub'a yüklemek için:
-
-1. GitHub hesabınızda `mnist-snn-implementation` adında boş bir repository
-   oluşturun. GitHub tarafında README, `.gitignore` veya license eklemeyin;
-   bunlar bu klasörde zaten bulunuyor.
-2. PowerShell'de proje klasöründe kendi Git kimliğinizi ayarlayın ve ilk commit'i
-   oluşturun:
-
-```powershell
-git config user.name "Ad Soyad"
-git config user.email "GitHub e-posta adresiniz"
-git add .
-git commit -m "Initial MNIST SNN implementation"
-```
-
-3. GitHub repository adresinizi remote olarak ekleyip gönderin:
-
-```powershell
-git remote add origin https://github.com/KULLANICI_ADIN/mnist-snn-implementation.git
-git push -u origin main
 ```
 
 Repository'yi hocanızla paylaşmak için public oluşturabilir veya private tutup
