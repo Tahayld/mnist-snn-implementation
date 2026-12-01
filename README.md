@@ -222,6 +222,3 @@ Diehl, P. U. & Cook, M. (2015), *Unsupervised learning of digit recognition
 using spike-timing-dependent plasticity*, Frontiers in Computational
 Neuroscience. https://doi.org/10.3389/fncom.2015.00099
 ```
-
-Repository'yi hocanızla paylaşmak için public oluşturabilir veya private tutup
-hocanızı collaborator olarak ekleyebilirsiniz. Erişim tercihini siz belirleyin.
